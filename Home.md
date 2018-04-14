@@ -6,8 +6,8 @@ This plugin serves as a substitute for the patch folder when an existing update 
 
 Note: Be wary of using a Vitamin dumped(or similar) eboot, it will be affected by save issues. 
 
-**GENERAL USAGE: ** https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(GENERAL)
+**GENERAL USAGE: https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(GENERAL) **
 
-**DLC USAGE: ** https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(DLC)
+**DLC USAGE: https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(DLC) **
 
 **More in-depth information on modding by Radziu, including newly added DLC:** https://github.com/TheRadziu/NoNpDRM-modding/wiki
