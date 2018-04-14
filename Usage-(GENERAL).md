@@ -1,8 +1,3 @@
-
-3.65 Confirmed working: https://twitter.com/dots_tb/status/972922611536576512
-
-Eboot.bin patching added based off: https://github.com/GabyPCgeeK/rePatch
-
 # How to use (GENERAL USE):
 
 	1. Install the plugin as any other kernel plugin, being sure to add it to the *KERNEL section of your config.txt.
