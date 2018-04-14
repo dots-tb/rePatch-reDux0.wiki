@@ -11,4 +11,5 @@ https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(GENERAL)
 ## DLC USAGE: 
 https://github.com/dots-tb/rePatch-reDux0/wiki/Usage-(DLC)
 
-**More in-depth information on modding by Radziu, including newly added DLC:** https://github.com/TheRadziu/NoNpDRM-modding/wiki
+## More in-depth information on modding by Radziu, including newly added DLC:
+https://github.com/TheRadziu/NoNpDRM-modding/wiki
