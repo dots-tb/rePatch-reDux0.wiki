@@ -4,4 +4,8 @@ by @Nkekev
 Custom DLC with optional base game modifications. This contains custom songs the original game did not come with.
 https://github.com/Nkekev/Superbeat-Xonic-Extended 
 
+# Region Changing DLC
+by ShadowSanctus
 
+Title says it all
+https://www.reddit.com/r/VitaPiracy/comments/8celzf/an_easy_tutorial_on_dlc_region_swap/
