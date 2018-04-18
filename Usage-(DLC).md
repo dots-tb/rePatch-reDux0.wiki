@@ -1,4 +1,4 @@
-1. Create the folder: `"ux0:reAddcont/<GAME ID>"`
+1. Create the folder: `"ux0:reAddcont/<TITLE ID>"`
 2. Place DECRYPTED content within this folder relating to DLC. This may include: DLC mods (similar to normal rePatch mods) or DLC decrypted/dumped by a pre-taihen dumper or Motoharu's tools.
 3. Please continue to the following sections pertaining to the subject you want.
 
