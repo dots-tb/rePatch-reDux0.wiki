@@ -9,3 +9,9 @@ by ShadowSanctus
 
 Title says it all
 https://www.reddit.com/r/VitaPiracy/comments/8celzf/an_easy_tutorial_on_dlc_region_swap/
+
+# Ridge Racer Custom DLC Music
+by IcySon55
+
+This allows custom music tracks as DLC in Ridge Racer.
+https://www.reddit.com/r/VitaPiracy/comments/8dfj4p/ridge_racer_custom_dlc_music/
