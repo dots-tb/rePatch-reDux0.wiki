@@ -15,3 +15,9 @@ by IcySon55
 
 This allows custom music tracks as DLC in Ridge Racer.
 https://www.reddit.com/r/VitaPiracy/comments/8dfj4p/ridge_racer_custom_dlc_music/
+
+# Faking on-disk DLC
+by juliosueiras
+
+This allows you to enable DLC which is already included in game, but behind a paywall. 
+https://www.reddit.com/r/VitaPiracy/comments/8e81f8/faking_most_unlock_dlc100kb/
