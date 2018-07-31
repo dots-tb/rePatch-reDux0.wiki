@@ -1,4 +1,4 @@
-# Install this ShipLog2.0:
+# Install ShipLog2.0 for logging:
 ## Readme: 
 https://github.com/CelesteBlue-dev/PSVita-RE-tools#shiplog-v20-usage
 ## Build:
