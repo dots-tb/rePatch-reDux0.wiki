@@ -21,3 +21,9 @@ by juliosueiras
 
 This allows you to enable DLC which is already included in game, but behind a paywall. 
 https://www.reddit.com/r/VitaPiracy/comments/8e81f8/faking_most_unlock_dlc100kb/
+
+# Deception IV: The Nightmare Princess DLC Unlock
+by miluthui
+
+This DLC was amazingly converted from the PS3 version of the game. 
+https://old.reddit.com/r/VitaPiracy/comments/9dh5jw/deception_iv_the_nightmare_princess_all_dlc/
