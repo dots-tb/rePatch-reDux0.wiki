@@ -19,7 +19,3 @@ NOTE: You now may mod the DLC directly as you could with MAIDUMP or VITAMIN.
 1. Make sure that ux0:addcont/<TITLE ID> does exist and that you have encrypted DLC. This includes officially downloaded DLC along with NoNpDRM DLC.
 2. Place completely decrypted content in corresponding folder:  `ux0:reAddcont/<TITLE ID>/<DLC ID>`
 NOTE: Modding still works in this mode.
-	
-# rePatch Addcont Injection Deficiency Supplement:	
-
-This program is for the maintenance of rePatch. It will allow the DECRYPTED + ENCRYPTED mode to work and will help delete no longer used rePatch game directories.
