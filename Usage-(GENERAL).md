@@ -4,7 +4,7 @@
 4. Place decrypted content within this TITLE ID folder. Exclude the sce_sys folder.
 5. You may delete overlapping files within the original patch folder or app folder to save space.
 
-**You should have 3 seperate folders:**
+**You should have 3 separate folders:**
 
 1. An app folder for the original app. (Minus the ones that are being patched by rePatch)
 2. A patch folder to contain the official update/patch files. (Minus the ones that are being patched by rePatch)
